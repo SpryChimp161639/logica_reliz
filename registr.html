@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza — Замовлення</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="registr.css" />
+  <script src="script.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-logo">
+      <div class="logo-circle">
+        <!-- Replace logo.png with your actual logo file -->
+        <img src="image.png" alt="Pizza logo" />
+      </div>
+    </div>
+
+    <div class="nav-links">
+      <a href="main.html">головна</a>
+      <a href="menu.html">меню</a>
+      <a href="#" class="active">замовити</a>
+      <a href="contacts.html">контакти</a>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="page stripe-bg">
+
+    <!-- ORDER CARD -->
+    <div class="card">
+      <div class="form-grid">
+        <input type="tel" placeholder="номер телефону" />
+        <textarea placeholder="додатковий опис замовлення"></textarea>
+        <input type="text" placeholder="ім'я замовника" />
+      </div>
+      <button class="btn-primary" type="submit" onclick="handleOrder()">замовити</button>
+    </div>
+
+    <!-- STATUS CARD -->
+    <div class="card">
+      <div class="status-row">
+        <input type="text" placeholder="номер замовлення" />
+        <a class="btn-hint" href="contacts.html">не прийшло замовлення?</a>
+      </div>
+      <button class="btn-primary" onclick="handleCheck()">перевірити готовність</button>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p class="footer-text">© 2026 Pizza. Free to use.</p>
+  </footer>
+
+  <!-- ERROR CONTAINER -->
+  <div id="error-container" class="error-container">
+    <div id="error-message" class="error-message"></div>
+    <button onclick="hideError()" class="error-close-btn">Закрити</button>
+  </div>
+
+</body>
+</html>
